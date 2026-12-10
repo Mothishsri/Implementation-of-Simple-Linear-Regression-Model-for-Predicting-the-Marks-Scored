@@ -8,10 +8,12 @@ To write a program to predict the marks scored by a student using the simple lin
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+1. Start the program and import the required Python libraries.
+2.Create a dataset containing the number of hours studied and the marks scored.
+3.Split the dataset into training and testing sets.
+4.Train a Simple Linear Regression model using the training data.
+5.Predict the marks for the test data and evaluate the model using Mean Squared Error (MSE) and R² score.
+
 
 ## Program:
 ```
